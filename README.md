@@ -1,5 +1,8 @@
 # Portfolio: Hasibul Hasan Emon
 
+[![Pipeline](https://github.com/nasahemon/portfolio/actions/workflows/pipeline.yml/badge.svg)](https://github.com/nasahemon/portfolio/actions/workflows/pipeline.yml)
+[![Live Site](https://img.shields.io/badge/Live-hasanemon.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://hasanemon.vercel.app)
+
 Personal site: a static HTML/CSS/JS site on **Vercel**, shipped by a **GitHub Actions** pipeline.
 Small site, production-style delivery.
 
